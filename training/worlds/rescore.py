@@ -40,7 +40,7 @@ CONTRASTS_P1 = [  # (X, Y): report X - Y per world
     ("constrained_k_sf", "constrained_k"), ("constrained_greedy_sf", "constrained_greedy"),
     ("constrained_wr_sf", "constrained_wr"), ("mcts_lcb", "mcts_search"), ("mcts_lcb2", "mcts_search"),
     ("mcq_t0.5", "constrained_mcts"), ("cql_enr_a2.0", "constrained_mcts"), ("iql_td_t0.7_b10.0", "constrained_mcts"),
-    ("mcts", "constrained_mcts")]
+    ("mcts", "constrained_mcts"), ("mcq_real", "constrained_mcts")]
 
 
 # ── paper 1 drafts ───────────────────────────────────────────────────────

@@ -1,0 +1,190 @@
+{
+ "source": "worlds/site/cache/rescore_p1_{a,c}.npz (3090, built 2026-11-14 by rescore.py p1; p1_drafts.npz verified to hold the current mcq_real tournament drafts vs all of OPP8 exactly)",
+ "protocol": "value = mean over the 7 common opponents (OPP8 minus constrained_mcts) of mean true win prob, both seats; contrast per world; mean and 2.5/97.5 percentiles over 1,000 worlds",
+ "families": {
+  "a": {
+   "default": {
+    "mcq_real - constrained_mcts": {
+     "mean": -8.327416369318962,
+     "lo95": -12.089217081665993,
+     "hi95": -3.6273525655269623,
+     "p_gt0": 0.001,
+     "worst10_mean": -11.865406066179276,
+     "worlds": 1000
+    },
+    "constrained_mcts_sf - constrained_mcts": {
+     "mean": -2.569864052534103,
+     "lo95": -4.110251218080521,
+     "hi95": -0.49279972910881076,
+     "p_gt0": 0.011,
+     "worst10_mean": -4.0079121589660645,
+     "worlds": 1000
+    },
+    "mcq_t0.5 - constrained_mcts": {
+     "mean": -12.748011994361878,
+     "lo95": -16.417446956038475,
+     "hi95": -7.736913859844208,
+     "p_gt0": 0.0,
+     "worst10_mean": -16.115734666585922,
+     "worlds": 1000
+    },
+    "value_pts": {
+     "mcq_real": 50.579349517822266,
+     "constrained_mcts": 58.90676498413086
+    }
+   },
+   "certify14": {
+    "mcq_real - constrained_mcts": {
+     "mean": -9.315042597055434,
+     "lo95": -13.083791881799698,
+     "hi95": -4.475288912653923,
+     "p_gt0": 0.0,
+     "worst10_mean": -12.864751815795898,
+     "worlds": 1000
+    },
+    "constrained_mcts_sf - constrained_mcts": {
+     "mean": -2.265726441144943,
+     "lo95": -3.820081800222397,
+     "hi95": -0.1978331804275513,
+     "p_gt0": 0.015,
+     "worst10_mean": -3.719997227191925,
+     "worlds": 1000
+    },
+    "mcq_t0.5 - constrained_mcts": {
+     "mean": -12.959756192564964,
+     "lo95": -16.649392396211624,
+     "hi95": -7.906084656715393,
+     "p_gt0": 0.0,
+     "worst10_mean": -16.344924807548523,
+     "worlds": 1000
+    },
+    "value_pts": {
+     "mcq_real": 49.74167251586914,
+     "constrained_mcts": 59.05670928955078
+    }
+   },
+   "stress": {
+    "mcq_real - constrained_mcts": {
+     "mean": -9.41147040128708,
+     "lo95": -13.204388245940208,
+     "hi95": -4.5287345349788675,
+     "p_gt0": 0.0,
+     "worst10_mean": -12.969333499670029,
+     "worlds": 1000
+    },
+    "constrained_mcts_sf - constrained_mcts": {
+     "mean": -2.22652645111084,
+     "lo95": -3.806016743183136,
+     "hi95": -0.13343930244445876,
+     "p_gt0": 0.018,
+     "worst10_mean": -3.6869398951530457,
+     "worlds": 1000
+    },
+    "mcq_t0.5 - constrained_mcts": {
+     "mean": -12.972219461202622,
+     "lo95": -16.60512313246727,
+     "hi95": -7.927016764879228,
+     "p_gt0": 0.0,
+     "worst10_mean": -16.35924607515335,
+     "worlds": 1000
+    },
+    "value_pts": {
+     "mcq_real": 49.65485382080078,
+     "constrained_mcts": 59.06631851196289
+    }
+   }
+  },
+  "c": {
+   "default": {
+    "mcq_real - constrained_mcts": {
+     "mean": -8.332023692131042,
+     "lo95": -12.070293352007866,
+     "hi95": -3.6536121368408203,
+     "p_gt0": 0.001,
+     "worst10_mean": -11.866432905197144,
+     "worlds": 1000
+    },
+    "constrained_mcts_sf - constrained_mcts": {
+     "mean": -2.569641226530075,
+     "lo95": -4.124401658773422,
+     "hi95": -0.4780328273773196,
+     "p_gt0": 0.012,
+     "worst10_mean": -4.004882216453552,
+     "worlds": 1000
+    },
+    "mcq_t0.5 - constrained_mcts": {
+     "mean": -12.743231037259102,
+     "lo95": -16.403123065829277,
+     "hi95": -7.700290754437447,
+     "p_gt0": 0.0,
+     "worst10_mean": -16.111361801624298,
+     "worlds": 1000
+    },
+    "value_pts": {
+     "mcq_real": 50.574737548828125,
+     "constrained_mcts": 58.90675735473633
+    }
+   },
+   "certify14": {
+    "mcq_real - constrained_mcts": {
+     "mean": -8.633934211730956,
+     "lo95": -12.404900565743446,
+     "hi95": -3.8864353299140935,
+     "p_gt0": 0.001,
+     "worst10_mean": -12.197846353054047,
+     "worlds": 1000
+    },
+    "constrained_mcts_sf - constrained_mcts": {
+     "mean": -1.8419411420822143,
+     "lo95": -3.4157882630825043,
+     "hi95": 0.24219095706939683,
+     "p_gt0": 0.043,
+     "worst10_mean": -3.3059247732162476,
+     "worlds": 1000
+    },
+    "mcq_t0.5 - constrained_mcts": {
+     "mean": -12.904919537901879,
+     "lo95": -16.59417435526848,
+     "hi95": -7.82528892159462,
+     "p_gt0": 0.0,
+     "worst10_mean": -16.299291789531708,
+     "worlds": 1000
+    },
+    "value_pts": {
+     "mcq_real": 50.05414581298828,
+     "constrained_mcts": 58.68807601928711
+    }
+   },
+   "stress": {
+    "mcq_real - constrained_mcts": {
+     "mean": -8.630731794238091,
+     "lo95": -12.685628980398178,
+     "hi95": -3.5820542275905627,
+     "p_gt0": 0.001,
+     "worst10_mean": -12.31177607178688,
+     "worlds": 1000
+    },
+    "constrained_mcts_sf - constrained_mcts": {
+     "mean": -1.742338275909424,
+     "lo95": -3.4188447892665863,
+     "hi95": 0.40717899799346796,
+     "p_gt0": 0.054,
+     "worst10_mean": -3.3292118310928345,
+     "worlds": 1000
+    },
+    "mcq_t0.5 - constrained_mcts": {
+     "mean": -12.866696336865425,
+     "lo95": -16.504177525639534,
+     "hi95": -7.760589197278024,
+     "p_gt0": 0.0,
+     "worst10_mean": -16.348421782255173,
+     "worlds": 1000
+    },
+    "value_pts": {
+     "mcq_real": 50.001705169677734,
+     "constrained_mcts": 58.6324348449707
+    }
+   }
+  }
+ }
+}
