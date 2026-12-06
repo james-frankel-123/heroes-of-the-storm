@@ -50,9 +50,14 @@ import numpy as np
 from paper1_revision import core
 
 OUT = os.path.join(core.RESULTS, "pikl")
-LAMBDA_FILE = os.path.join(OUT, "lambda.json")
+# PIKL_VARIANT=rootq: control arm added after the first results, the same closed-form move with the masked
+# MCTS policy kept as the root prior (anchor in the move choice only); lambda by the same rule on this
+# search's own root statistics, in its own file, fixed before its runs.
+ROOTQ = os.environ.get("PIKL_VARIANT") == "rootq"
+LAMBDA_FILE = os.path.join(OUT, "lambda_rootq.json" if ROOTQ else "lambda.json")
 MULTS = (0.25, 1.0, 4.0)
-AGENTS = [f"pikl_m{m:g}" for m in MULTS]
+AGENTS = [f"{'piklq' if ROOTQ else 'pikl'}_m{m:g}" for m in MULTS]
+ALL_AGENTS = [f"{p}_m{m:g}" for p in ("pikl", "piklq") for m in MULTS]
 OPP8 = ["mcts", "constrained_mcts", "enriched", "constrained_greedy", "k_oof", "gourdeau", "gourdeau_disc", "gd"]
 PAIRS = [(a, o) for a in AGENTS for o in OPP8] + [(o, a) for a in AGENTS for o in OPP8]
 SIMS = 200
@@ -64,7 +69,7 @@ DIAG = {"decisions": 0, "differs_from_visit_argmax": 0, "chose_unvisited": 0, "p
 
 def lambdas():
     L = json.load(open(LAMBDA_FILE))
-    return {f"pikl_m{float(m):g}": float(v) for m, v in L["lambda"].items()}
+    return {f"{'piklq' if ROOTQ else 'pikl'}_m{float(m):g}": float(v) for m, v in L["lambda"].items()}
 
 
 def anchor(x, our):
@@ -128,7 +133,7 @@ def new_search(x, team, game_map, tier, pol, lam):
     s.floor = False
     s.lam = lam
     s.anchor_ = anchor(x, team)
-    s.pol = _RootAnchor(_MaskedPolicy(pol, s), x[:289].tobytes(), s.anchor_[0])
+    s.pol = _MaskedPolicy(pol, s) if ROOTQ else _RootAnchor(_MaskedPolicy(pol, s), x[:289].tobytes(), s.anchor_[0])
     return s
 
 
@@ -272,7 +277,7 @@ def cmd_pair(spec, n):
     t = time.time()
     R = se.run_pair(a, b, n)
     assert R["seed"] == seed
-    R["search"] = {k: {"pikl_lambda": lambdas()[k], "sims": SIMS, "root_prior": "pi_GD", "floor": False}
+    R["search"] = {k: {"pikl_lambda": lambdas()[k], "sims": SIMS, "root_prior": "mcts_policy" if ROOTQ else "pi_GD", "floor": False}
                    for k in (a, b) if k in AGENTS}
     R["pikl_diag"] = dict(DIAG)
     R["secs"] = time.time() - t
@@ -304,7 +309,7 @@ def cmd_queue(procs, n):
 
 # ── scoring: same estimator as ood_frontier.score, on the rows we report ──
 REF = ["constrained_mcts", "constrained_mcts_sf", "search_sf", "constrained_mcts_ft_sf", "search_ft_sf", "gd",
-       "cql_enr_a2.0"]
+       "cql_enr_a2.0", "search_c"]
 
 
 def cmd_score():
@@ -313,7 +318,7 @@ def cmd_score():
     from paper1_revision import judge_ood_calibration as joc
     from paper1_revision import support_mitigation as sm
     from shared import HERO_TO_IDX
-    keep = set(REF) | set(AGENTS)
+    keep = set(REF) | set(ALL_AGENTS)
     recs = [x for x in of.records() if (x[0] in OPP8 or x[1] in OPP8) and (x[0] in keep or x[1] in keep)]
     for f in sorted(glob.glob(os.path.join(OUT, "tournament", "*.json"))):
         R = json.load(open(f))
@@ -339,8 +344,13 @@ def cmd_score():
         P[(j, "corrected")] = of.sig(of.logit(sc[j]) + (sm.bin_feats(m0, jc["edges"]) - sm.bin_feats(m1, jc["edges"])) @ wb)
     S0 = np.array([a for a, _, _ in recs])
     S1 = np.array([b for _, b, _ in recs])
-    res = {"opponents": OPP8, "lambda": lambdas(), "strategies": {}}
-    for s in REF + AGENTS:
+    lam = {}
+    for f, pre in (("lambda.json", "pikl"), ("lambda_rootq.json", "piklq")):
+        if os.path.exists(os.path.join(OUT, f)):
+            L = json.load(open(os.path.join(OUT, f)))
+            lam.update({f"{pre}_m{float(m):g}": float(v) for m, v in L["lambda"].items()})
+    res = {"opponents": OPP8, "lambda": lam, "strategies": {}}
+    for s in REF + ALL_AGENTS:
         opps = [o for o in OPP8 if o != s]
         row = {}
         for (j, form), v in P.items():
@@ -355,13 +365,14 @@ def cmd_score():
         if "consensus/raw" not in row:
             print("incomplete", s)
             continue
-        sel0, sel1 = S0 == s, S1 == s
+        new = [x for x in ALL_AGENTS + ["search_c"] if x != s]   # drafts added here do not move the paper's reference support
+        sel0, sel1 = (S0 == s) & ~np.isin(S1, new), (S1 == s) & ~np.isin(S0, new)
         mm = {k: np.concatenate([np.asarray(m0[k])[sel0], np.asarray(m1[k])[sel1]]) for k in ("min3", "pmi", "n5")}
         row["support"] = {"teams": int(len(mm["min3"])), "min3_below_25": float((mm["min3"] < 25).mean()),
                           "min3_median": float(np.median(mm["min3"])), "pmi_mean": float(mm["pmi"].mean()),
                           "seen_exact": float((mm["n5"] > 0).mean())}
-        if s in AGENTS:
-            D = [json.load(open(pair_path(*p)))["pikl_diag"] for p in PAIRS if s in p]
+        if s in ALL_AGENTS:
+            D = [json.load(open(pair_path(*p)))["pikl_diag"] for p in [(s, o) for o in OPP8] + [(o, s) for o in OPP8]]
             row["diag"] = {k: int(sum(d[k] for d in D)) for k in D[0]}
         res["strategies"][s] = row
     json.dump(res, open(os.path.join(OUT, "frontier.json"), "w"), indent=1)

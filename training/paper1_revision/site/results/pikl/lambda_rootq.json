@@ -1,0 +1,3405 @@
+{
+ "rule": "lambda_m = m * median(q_spread) / median(l_spread) over the calibration states; spreads = max - min over the 5 most visited root children (fewer if fewer were visited) of Q (win prob) and of log pi_GD",
+ "multipliers": [
+  0.25,
+  1.0,
+  4.0
+ ],
+ "states": 200,
+ "sims": 200,
+ "median_q_spread": 0.10693577316296837,
+ "median_l_spread": 1.6764860038504112,
+ "iqr_q_spread": [
+  0.05266416677198507,
+  0.16383700669537934
+ ],
+ "iqr_l_spread": [
+  0.9420857279411361,
+  2.2548282235788775
+ ],
+ "lambda": {
+  "0.25": 0.015946416032905635,
+  "1": 0.06378566413162254,
+  "4": 0.25514265652649015
+ },
+ "secs": 59.71223044395447,
+ "created": "2026-12-06 10:12:11",
+ "rows": [
+  {
+   "file": "constrained_mcts__gourdeau_disc.json",
+   "draft": 170,
+   "step": 0,
+   "seat": 0,
+   "game_map": "Blackheart's Bay",
+   "tier": "low",
+   "legal": 90,
+   "visited": 2,
+   "q_spread": 0.12111513002046237,
+   "l_spread": 1.3944751203850787,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__enriched.json",
+   "draft": 45,
+   "step": 0,
+   "seat": 0,
+   "game_map": "Braxis Holdout",
+   "tier": "low",
+   "legal": 90,
+   "visited": 3,
+   "q_spread": 0.11277757498559765,
+   "l_spread": 1.888759876151223,
+   "top_visits": [
+    130,
+    69,
+    1
+   ]
+  },
+  {
+   "file": "enriched__constrained_mcts.json",
+   "draft": 166,
+   "step": 1,
+   "seat": 1,
+   "game_map": "Volskaya Foundry",
+   "tier": "high",
+   "legal": 89,
+   "visited": 2,
+   "q_spread": 0.08085721240542654,
+   "l_spread": 1.6007636900931517,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gd.json",
+   "draft": 148,
+   "step": 0,
+   "seat": 0,
+   "game_map": "Infernal Shrines",
+   "tier": "mid",
+   "legal": 90,
+   "visited": 3,
+   "q_spread": 0.26709091108633654,
+   "l_spread": 1.9673858136634865,
+   "top_visits": [
+    157,
+    42,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__k_oof.json",
+   "draft": 62,
+   "step": 0,
+   "seat": 0,
+   "game_map": "Garden of Terror",
+   "tier": "mid",
+   "legal": 90,
+   "visited": 3,
+   "q_spread": 0.25680886767684985,
+   "l_spread": 1.743938014145915,
+   "top_visits": [
+    139,
+    60,
+    1
+   ]
+  },
+  {
+   "file": "gd__constrained_mcts.json",
+   "draft": 76,
+   "step": 1,
+   "seat": 1,
+   "game_map": "Garden of Terror",
+   "tier": "high",
+   "legal": 89,
+   "visited": 3,
+   "q_spread": 0.03529541860134622,
+   "l_spread": 0.7024957573302171,
+   "top_visits": [
+    102,
+    97,
+    1
+   ]
+  },
+  {
+   "file": "constrained_greedy__constrained_mcts.json",
+   "draft": 143,
+   "step": 1,
+   "seat": 1,
+   "game_map": "Braxis Holdout",
+   "tier": "mid",
+   "legal": 89,
+   "visited": 3,
+   "q_spread": 0.1270004415600633,
+   "l_spread": 0.2729316142444782,
+   "top_visits": [
+    114,
+    85,
+    1
+   ]
+  },
+  {
+   "file": "gd__constrained_mcts.json",
+   "draft": 97,
+   "step": 1,
+   "seat": 1,
+   "game_map": "Warhead Junction",
+   "tier": "low",
+   "legal": 89,
+   "visited": 4,
+   "q_spread": 0.11264667246751714,
+   "l_spread": 0.8081233868450135,
+   "top_visits": [
+    167,
+    23,
+    9,
+    1
+   ]
+  },
+  {
+   "file": "gd__constrained_mcts.json",
+   "draft": 82,
+   "step": 1,
+   "seat": 1,
+   "game_map": "Volskaya Foundry",
+   "tier": "high",
+   "legal": 89,
+   "visited": 3,
+   "q_spread": 0.10073720314972845,
+   "l_spread": 1.7027093275217298,
+   "top_visits": [
+    190,
+    9,
+    1
+   ]
+  },
+  {
+   "file": "constrained_greedy__constrained_mcts.json",
+   "draft": 166,
+   "step": 1,
+   "seat": 1,
+   "game_map": "Volskaya Foundry",
+   "tier": "high",
+   "legal": 89,
+   "visited": 2,
+   "q_spread": 0.17135508695332224,
+   "l_spread": 1.5601537713093432,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "gd__constrained_mcts.json",
+   "draft": 73,
+   "step": 1,
+   "seat": 1,
+   "game_map": "Braxis Holdout",
+   "tier": "high",
+   "legal": 89,
+   "visited": 2,
+   "q_spread": 0.27988581577697524,
+   "l_spread": 0.29701731108158747,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "gourdeau_disc__constrained_mcts.json",
+   "draft": 196,
+   "step": 1,
+   "seat": 1,
+   "game_map": "Alterac Pass",
+   "tier": "high",
+   "legal": 89,
+   "visited": 3,
+   "q_spread": 0.132085250571917,
+   "l_spread": 1.3645760854124376,
+   "top_visits": [
+    117,
+    82,
+    1
+   ]
+  },
+  {
+   "file": "constrained_greedy__constrained_mcts.json",
+   "draft": 142,
+   "step": 1,
+   "seat": 1,
+   "game_map": "Blackheart's Bay",
+   "tier": "mid",
+   "legal": 89,
+   "visited": 3,
+   "q_spread": 0.11175609745206028,
+   "l_spread": 1.7971808768858795,
+   "top_visits": [
+    157,
+    41,
+    2
+   ]
+  },
+  {
+   "file": "enriched__constrained_mcts.json",
+   "draft": 80,
+   "step": 1,
+   "seat": 1,
+   "game_map": "Tomb of the Spider Queen",
+   "tier": "high",
+   "legal": 89,
+   "visited": 2,
+   "q_spread": 0.058391174013050606,
+   "l_spread": 2.411878604191944,
+   "top_visits": [
+    198,
+    2
+   ]
+  },
+  {
+   "file": "constrained_mcts__mcts.json",
+   "draft": 86,
+   "step": 0,
+   "seat": 0,
+   "game_map": "Blackheart's Bay",
+   "tier": "low",
+   "legal": 90,
+   "visited": 3,
+   "q_spread": 0.013617991928810413,
+   "l_spread": 1.9728177469995485,
+   "top_visits": [
+    119,
+    79,
+    2
+   ]
+  },
+  {
+   "file": "gd__constrained_mcts.json",
+   "draft": 54,
+   "step": 1,
+   "seat": 1,
+   "game_map": "Volskaya Foundry",
+   "tier": "low",
+   "legal": 89,
+   "visited": 3,
+   "q_spread": 0.2118755656758834,
+   "l_spread": 2.2032509111752137,
+   "top_visits": [
+    190,
+    9,
+    1
+   ]
+  },
+  {
+   "file": "constrained_greedy__constrained_mcts.json",
+   "draft": 149,
+   "step": 1,
+   "seat": 1,
+   "game_map": "Sky Temple",
+   "tier": "mid",
+   "legal": 89,
+   "visited": 2,
+   "q_spread": 0.1719641933466174,
+   "l_spread": 1.056656735262411,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__constrained_greedy.json",
+   "draft": 106,
+   "step": 0,
+   "seat": 0,
+   "game_map": "Infernal Shrines",
+   "tier": "mid",
+   "legal": 90,
+   "visited": 2,
+   "q_spread": 0.011063154876048475,
+   "l_spread": 0.6569748248642666,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__k_oof.json",
+   "draft": 89,
+   "step": 0,
+   "seat": 0,
+   "game_map": "Dragon Shire",
+   "tier": "low",
+   "legal": 90,
+   "visited": 2,
+   "q_spread": 0.0017283689216671672,
+   "l_spread": 0.6328935262907489,
+   "top_visits": [
+    143,
+    57
+   ]
+  },
+  {
+   "file": "constrained_mcts__k_oof.json",
+   "draft": 174,
+   "step": 0,
+   "seat": 0,
+   "game_map": "Garden of Terror",
+   "tier": "low",
+   "legal": 90,
+   "visited": 2,
+   "q_spread": 0.02633490845669706,
+   "l_spread": 0.41594844244062035,
+   "top_visits": [
+    102,
+    98
+   ]
+  },
+  {
+   "file": "gd__constrained_mcts.json",
+   "draft": 185,
+   "step": 1,
+   "seat": 1,
+   "game_map": "Braxis Holdout",
+   "tier": "mid",
+   "legal": 89,
+   "visited": 2,
+   "q_spread": 0.057209700688819476,
+   "l_spread": 2.313901721523443,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gd.json",
+   "draft": 87,
+   "step": 0,
+   "seat": 0,
+   "game_map": "Braxis Holdout",
+   "tier": "low",
+   "legal": 90,
+   "visited": 2,
+   "q_spread": 0.08147995885901543,
+   "l_spread": 1.3518046084080662,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gd.json",
+   "draft": 71,
+   "step": 0,
+   "seat": 0,
+   "game_map": "Battlefield of Eternity",
+   "tier": "high",
+   "legal": 90,
+   "visited": 2,
+   "q_spread": 0.2077937856358814,
+   "l_spread": 3.0440143846738987,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "mcts__constrained_mcts.json",
+   "draft": 33,
+   "step": 1,
+   "seat": 1,
+   "game_map": "Dragon Shire",
+   "tier": "high",
+   "legal": 89,
+   "visited": 3,
+   "q_spread": 0.023177121052169958,
+   "l_spread": 2.8822541668264448,
+   "top_visits": [
+    113,
+    60,
+    27
+   ]
+  },
+  {
+   "file": "constrained_mcts__gourdeau.json",
+   "draft": 45,
+   "step": 0,
+   "seat": 0,
+   "game_map": "Braxis Holdout",
+   "tier": "low",
+   "legal": 90,
+   "visited": 3,
+   "q_spread": 0.14787415392342196,
+   "l_spread": 1.888759876151223,
+   "top_visits": [
+    136,
+    63,
+    1
+   ]
+  },
+  {
+   "file": "constrained_greedy__constrained_mcts.json",
+   "draft": 150,
+   "step": 3,
+   "seat": 1,
+   "game_map": "Tomb of the Spider Queen",
+   "tier": "mid",
+   "legal": 87,
+   "visited": 4,
+   "q_spread": 0.11068959419937086,
+   "l_spread": 1.8844501501059576,
+   "top_visits": [
+    171,
+    15,
+    13,
+    1
+   ]
+  },
+  {
+   "file": "gourdeau__constrained_mcts.json",
+   "draft": 112,
+   "step": 3,
+   "seat": 1,
+   "game_map": "Alterac Pass",
+   "tier": "high",
+   "legal": 87,
+   "visited": 4,
+   "q_spread": 0.2204757185571642,
+   "l_spread": 2.0492000545644196,
+   "top_visits": [
+    106,
+    81,
+    12,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__mcts.json",
+   "draft": 129,
+   "step": 2,
+   "seat": 0,
+   "game_map": "Braxis Holdout",
+   "tier": "low",
+   "legal": 88,
+   "visited": 5,
+   "q_spread": 0.30338276747571663,
+   "l_spread": 2.2110292846731596,
+   "top_visits": [
+    74,
+    66,
+    43,
+    16,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__enriched.json",
+   "draft": 83,
+   "step": 2,
+   "seat": 0,
+   "game_map": "Warhead Junction",
+   "tier": "high",
+   "legal": 88,
+   "visited": 2,
+   "q_spread": 0.047087471710096085,
+   "l_spread": 2.622429657168901,
+   "top_visits": [
+    182,
+    18
+   ]
+  },
+  {
+   "file": "enriched__constrained_mcts.json",
+   "draft": 89,
+   "step": 3,
+   "seat": 1,
+   "game_map": "Dragon Shire",
+   "tier": "low",
+   "legal": 87,
+   "visited": 1,
+   "q_spread": 0.0,
+   "l_spread": 0.0,
+   "top_visits": [
+    200
+   ]
+  },
+  {
+   "file": "constrained_mcts__gd.json",
+   "draft": 30,
+   "step": 2,
+   "seat": 0,
+   "game_map": "Blackheart's Bay",
+   "tier": "high",
+   "legal": 88,
+   "visited": 2,
+   "q_spread": 0.1555509033365945,
+   "l_spread": 1.0879545575428402,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "k_oof__constrained_mcts.json",
+   "draft": 106,
+   "step": 3,
+   "seat": 1,
+   "game_map": "Infernal Shrines",
+   "tier": "mid",
+   "legal": 87,
+   "visited": 2,
+   "q_spread": 0.10529382548259991,
+   "l_spread": 2.1617085170835977,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__mcts.json",
+   "draft": 193,
+   "step": 2,
+   "seat": 0,
+   "game_map": "Towers of Doom",
+   "tier": "mid",
+   "legal": 88,
+   "visited": 5,
+   "q_spread": 0.10615229523538766,
+   "l_spread": 3.032029397585689,
+   "top_visits": [
+    119,
+    45,
+    24,
+    11,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gd.json",
+   "draft": 12,
+   "step": 2,
+   "seat": 0,
+   "game_map": "Volskaya Foundry",
+   "tier": "low",
+   "legal": 88,
+   "visited": 2,
+   "q_spread": 0.01761523526850972,
+   "l_spread": 0.31062496044500376,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__constrained_greedy.json",
+   "draft": 118,
+   "step": 2,
+   "seat": 0,
+   "game_map": "Garden of Terror",
+   "tier": "high",
+   "legal": 88,
+   "visited": 2,
+   "q_spread": 0.24936263043778945,
+   "l_spread": 1.8476662252676812,
+   "top_visits": [
+    197,
+    3
+   ]
+  },
+  {
+   "file": "gourdeau__constrained_mcts.json",
+   "draft": 122,
+   "step": 3,
+   "seat": 1,
+   "game_map": "Tomb of the Spider Queen",
+   "tier": "high",
+   "legal": 87,
+   "visited": 2,
+   "q_spread": 0.08422157752680814,
+   "l_spread": 1.8491558687940408,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "k_oof__constrained_mcts.json",
+   "draft": 96,
+   "step": 3,
+   "seat": 1,
+   "game_map": "Volskaya Foundry",
+   "tier": "low",
+   "legal": 87,
+   "visited": 2,
+   "q_spread": 0.22526688001900808,
+   "l_spread": 2.910541873054794,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__enriched.json",
+   "draft": 64,
+   "step": 2,
+   "seat": 0,
+   "game_map": "Infernal Shrines",
+   "tier": "mid",
+   "legal": 88,
+   "visited": 1,
+   "q_spread": 0.0,
+   "l_spread": 0.0,
+   "top_visits": [
+    200
+   ]
+  },
+  {
+   "file": "constrained_mcts__k_oof.json",
+   "draft": 12,
+   "step": 2,
+   "seat": 0,
+   "game_map": "Volskaya Foundry",
+   "tier": "low",
+   "legal": 88,
+   "visited": 2,
+   "q_spread": 0.05613927787834916,
+   "l_spread": 1.9333003350736453,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gd.json",
+   "draft": 54,
+   "step": 2,
+   "seat": 0,
+   "game_map": "Volskaya Foundry",
+   "tier": "low",
+   "legal": 88,
+   "visited": 2,
+   "q_spread": 0.11319278717661635,
+   "l_spread": 2.1499469693809243,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__k_oof.json",
+   "draft": 198,
+   "step": 2,
+   "seat": 0,
+   "game_map": "Blackheart's Bay",
+   "tier": "high",
+   "legal": 88,
+   "visited": 1,
+   "q_spread": 0.0,
+   "l_spread": 0.0,
+   "top_visits": [
+    200
+   ]
+  },
+  {
+   "file": "enriched__constrained_mcts.json",
+   "draft": 175,
+   "step": 3,
+   "seat": 1,
+   "game_map": "Hanamura Temple",
+   "tier": "low",
+   "legal": 87,
+   "visited": 2,
+   "q_spread": 0.09826093942071146,
+   "l_spread": 2.023618562481323,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "gourdeau__constrained_mcts.json",
+   "draft": 122,
+   "step": 3,
+   "seat": 1,
+   "game_map": "Tomb of the Spider Queen",
+   "tier": "high",
+   "legal": 87,
+   "visited": 3,
+   "q_spread": 0.15082968568481459,
+   "l_spread": 2.9964339918761027,
+   "top_visits": [
+    161,
+    38,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gd.json",
+   "draft": 140,
+   "step": 2,
+   "seat": 0,
+   "game_map": "Alterac Pass",
+   "tier": "mid",
+   "legal": 88,
+   "visited": 2,
+   "q_spread": 0.10409906683037196,
+   "l_spread": 0.7857808930669825,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gourdeau.json",
+   "draft": 79,
+   "step": 2,
+   "seat": 0,
+   "game_map": "Sky Temple",
+   "tier": "high",
+   "legal": 88,
+   "visited": 2,
+   "q_spread": 0.042107529550005296,
+   "l_spread": 0.05007369398830219,
+   "top_visits": [
+    190,
+    10
+   ]
+  },
+  {
+   "file": "constrained_mcts__k_oof.json",
+   "draft": 21,
+   "step": 2,
+   "seat": 0,
+   "game_map": "Hanamura Temple",
+   "tier": "mid",
+   "legal": 88,
+   "visited": 3,
+   "q_spread": 0.0503686821759769,
+   "l_spread": 2.6421340191226066,
+   "top_visits": [
+    168,
+    30,
+    2
+   ]
+  },
+  {
+   "file": "constrained_greedy__constrained_mcts.json",
+   "draft": 47,
+   "step": 3,
+   "seat": 1,
+   "game_map": "Dragon Shire",
+   "tier": "low",
+   "legal": 87,
+   "visited": 4,
+   "q_spread": 0.052112327526041,
+   "l_spread": 2.1238984234973346,
+   "top_visits": [
+    141,
+    32,
+    16,
+    11
+   ]
+  },
+  {
+   "file": "gd__constrained_mcts.json",
+   "draft": 174,
+   "step": 3,
+   "seat": 1,
+   "game_map": "Garden of Terror",
+   "tier": "low",
+   "legal": 87,
+   "visited": 2,
+   "q_spread": 0.10419122558825916,
+   "l_spread": 1.6830863925753246,
+   "top_visits": [
+    193,
+    7
+   ]
+  },
+  {
+   "file": "enriched__constrained_mcts.json",
+   "draft": 12,
+   "step": 3,
+   "seat": 1,
+   "game_map": "Volskaya Foundry",
+   "tier": "low",
+   "legal": 87,
+   "visited": 2,
+   "q_spread": 0.013632191596969045,
+   "l_spread": 1.710139779675846,
+   "top_visits": [
+    198,
+    2
+   ]
+  },
+  {
+   "file": "constrained_mcts__gourdeau.json",
+   "draft": 106,
+   "step": 2,
+   "seat": 0,
+   "game_map": "Infernal Shrines",
+   "tier": "mid",
+   "legal": 88,
+   "visited": 2,
+   "q_spread": 0.02108710409394965,
+   "l_spread": 1.4254515663651337,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__enriched.json",
+   "draft": 158,
+   "step": 4,
+   "seat": 0,
+   "game_map": "Cursed Hollow",
+   "tier": "high",
+   "legal": 86,
+   "visited": 2,
+   "q_spread": 0.015019594059901609,
+   "l_spread": 2.0128444226641626,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__mcts.json",
+   "draft": 23,
+   "step": 4,
+   "seat": 0,
+   "game_map": "Sky Temple",
+   "tier": "mid",
+   "legal": 86,
+   "visited": 2,
+   "q_spread": 0.27403603833125706,
+   "l_spread": 1.1187592084968476,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "enriched__constrained_mcts.json",
+   "draft": 119,
+   "step": 5,
+   "seat": 1,
+   "game_map": "Hanamura Temple",
+   "tier": "high",
+   "legal": 85,
+   "visited": 3,
+   "q_spread": 0.11630567768524758,
+   "l_spread": 3.812635178679732,
+   "top_visits": [
+    193,
+    6,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__constrained_greedy.json",
+   "draft": 192,
+   "step": 4,
+   "seat": 0,
+   "game_map": "Tomb of the Spider Queen",
+   "tier": "mid",
+   "legal": 86,
+   "visited": 3,
+   "q_spread": 0.04325623191935235,
+   "l_spread": 2.250431548073547,
+   "top_visits": [
+    169,
+    30,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__k_oof.json",
+   "draft": 141,
+   "step": 4,
+   "seat": 0,
+   "game_map": "Battlefield of Eternity",
+   "tier": "mid",
+   "legal": 86,
+   "visited": 2,
+   "q_spread": 0.08065617599204622,
+   "l_spread": 0.5115250438548764,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gourdeau.json",
+   "draft": 144,
+   "step": 4,
+   "seat": 0,
+   "game_map": "Cursed Hollow",
+   "tier": "mid",
+   "legal": 86,
+   "visited": 2,
+   "q_spread": 0.2793319963564796,
+   "l_spread": 0.7483092642802016,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__k_oof.json",
+   "draft": 28,
+   "step": 4,
+   "seat": 0,
+   "game_map": "Alterac Pass",
+   "tier": "high",
+   "legal": 86,
+   "visited": 2,
+   "q_spread": 0.07942180671353005,
+   "l_spread": 2.106291435647781,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__constrained_greedy.json",
+   "draft": 83,
+   "step": 4,
+   "seat": 0,
+   "game_map": "Warhead Junction",
+   "tier": "high",
+   "legal": 86,
+   "visited": 2,
+   "q_spread": 0.04663228031065325,
+   "l_spread": 1.5331108930632107,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "enriched__constrained_mcts.json",
+   "draft": 48,
+   "step": 5,
+   "seat": 1,
+   "game_map": "Garden of Terror",
+   "tier": "low",
+   "legal": 85,
+   "visited": 2,
+   "q_spread": 0.18288138368392026,
+   "l_spread": 0.39753582654362773,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gd.json",
+   "draft": 52,
+   "step": 4,
+   "seat": 0,
+   "game_map": "Tomb of the Spider Queen",
+   "tier": "low",
+   "legal": 86,
+   "visited": 2,
+   "q_spread": 0.1754741538063665,
+   "l_spread": 2.640039423939039,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__k_oof.json",
+   "draft": 34,
+   "step": 4,
+   "seat": 0,
+   "game_map": "Garden of Terror",
+   "tier": "high",
+   "legal": 86,
+   "visited": 2,
+   "q_spread": 0.13831263771012114,
+   "l_spread": 1.669885615125498,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "gd__constrained_mcts.json",
+   "draft": 32,
+   "step": 5,
+   "seat": 1,
+   "game_map": "Cursed Hollow",
+   "tier": "high",
+   "legal": 85,
+   "visited": 2,
+   "q_spread": 0.06560160412278548,
+   "l_spread": 2.5364412932196068,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "gd__constrained_mcts.json",
+   "draft": 96,
+   "step": 5,
+   "seat": 1,
+   "game_map": "Volskaya Foundry",
+   "tier": "low",
+   "legal": 85,
+   "visited": 3,
+   "q_spread": 0.24031285215647424,
+   "l_spread": 1.3368877501417051,
+   "top_visits": [
+    125,
+    74,
+    1
+   ]
+  },
+  {
+   "file": "constrained_greedy__constrained_mcts.json",
+   "draft": 46,
+   "step": 5,
+   "seat": 1,
+   "game_map": "Cursed Hollow",
+   "tier": "low",
+   "legal": 85,
+   "visited": 3,
+   "q_spread": 0.19264253449865043,
+   "l_spread": 0.839940423950857,
+   "top_visits": [
+    112,
+    87,
+    1
+   ]
+  },
+  {
+   "file": "enriched__constrained_mcts.json",
+   "draft": 148,
+   "step": 5,
+   "seat": 1,
+   "game_map": "Infernal Shrines",
+   "tier": "mid",
+   "legal": 85,
+   "visited": 2,
+   "q_spread": 0.3721376551526928,
+   "l_spread": 1.7302570341545818,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__k_oof.json",
+   "draft": 194,
+   "step": 4,
+   "seat": 0,
+   "game_map": "Volskaya Foundry",
+   "tier": "mid",
+   "legal": 86,
+   "visited": 3,
+   "q_spread": 0.23726606035440573,
+   "l_spread": 1.4967708543426017,
+   "top_visits": [
+    188,
+    11,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__k_oof.json",
+   "draft": 140,
+   "step": 4,
+   "seat": 0,
+   "game_map": "Alterac Pass",
+   "tier": "mid",
+   "legal": 86,
+   "visited": 3,
+   "q_spread": 0.06891093642394286,
+   "l_spread": 1.5198609914027803,
+   "top_visits": [
+    147,
+    52,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__mcts.json",
+   "draft": 3,
+   "step": 4,
+   "seat": 0,
+   "game_map": "Braxis Holdout",
+   "tier": "low",
+   "legal": 86,
+   "visited": 3,
+   "q_spread": 0.21725582061581827,
+   "l_spread": 2.2423538516506483,
+   "top_visits": [
+    180,
+    18,
+    2
+   ]
+  },
+  {
+   "file": "constrained_mcts__mcts.json",
+   "draft": 102,
+   "step": 4,
+   "seat": 0,
+   "game_map": "Cursed Hollow",
+   "tier": "mid",
+   "legal": 86,
+   "visited": 5,
+   "q_spread": 0.1825345429466435,
+   "l_spread": 2.977357719901042,
+   "top_visits": [
+    79,
+    69,
+    23,
+    23,
+    6
+   ]
+  },
+  {
+   "file": "k_oof__constrained_mcts.json",
+   "draft": 0,
+   "step": 5,
+   "seat": 1,
+   "game_map": "Alterac Pass",
+   "tier": "low",
+   "legal": 85,
+   "visited": 4,
+   "q_spread": 0.13570384505278832,
+   "l_spread": 2.0139089686916614,
+   "top_visits": [
+    161,
+    21,
+    17,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__mcts.json",
+   "draft": 60,
+   "step": 4,
+   "seat": 0,
+   "game_map": "Cursed Hollow",
+   "tier": "mid",
+   "legal": 86,
+   "visited": 2,
+   "q_spread": 0.19465456151446925,
+   "l_spread": 1.5656935018419462,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "gd__constrained_mcts.json",
+   "draft": 3,
+   "step": 5,
+   "seat": 1,
+   "game_map": "Braxis Holdout",
+   "tier": "low",
+   "legal": 85,
+   "visited": 4,
+   "q_spread": 0.07016821325675904,
+   "l_spread": 2.018958921051936,
+   "top_visits": [
+    172,
+    19,
+    8,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gd.json",
+   "draft": 199,
+   "step": 4,
+   "seat": 0,
+   "game_map": "Braxis Holdout",
+   "tier": "high",
+   "legal": 86,
+   "visited": 2,
+   "q_spread": 0.3095169163925959,
+   "l_spread": 0.7142507514216767,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__enriched.json",
+   "draft": 167,
+   "step": 4,
+   "seat": 0,
+   "game_map": "Warhead Junction",
+   "tier": "high",
+   "legal": 86,
+   "visited": 2,
+   "q_spread": 0.05811129046754526,
+   "l_spread": 1.6690001544630384,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__enriched.json",
+   "draft": 156,
+   "step": 4,
+   "seat": 0,
+   "game_map": "Blackheart's Bay",
+   "tier": "high",
+   "legal": 86,
+   "visited": 2,
+   "q_spread": 0.12353884629282968,
+   "l_spread": 1.368077670627029,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "k_oof__constrained_mcts.json",
+   "draft": 175,
+   "step": 6,
+   "seat": 1,
+   "game_map": "Hanamura Temple",
+   "tier": "low",
+   "legal": 84,
+   "visited": 3,
+   "q_spread": 0.25779607082726264,
+   "l_spread": 1.4901032111360553,
+   "top_visits": [
+    189,
+    10,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__k_oof.json",
+   "draft": 182,
+   "step": 7,
+   "seat": 0,
+   "game_map": "Alterac Pass",
+   "tier": "mid",
+   "legal": 83,
+   "visited": 2,
+   "q_spread": 0.11788653981315322,
+   "l_spread": 0.8861387603545356,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "gourdeau_disc__constrained_mcts.json",
+   "draft": 174,
+   "step": 6,
+   "seat": 1,
+   "game_map": "Garden of Terror",
+   "tier": "low",
+   "legal": 84,
+   "visited": 3,
+   "q_spread": 0.11051239372242938,
+   "l_spread": 1.720403032623726,
+   "top_visits": [
+    149,
+    50,
+    1
+   ]
+  },
+  {
+   "file": "constrained_greedy__constrained_mcts.json",
+   "draft": 88,
+   "step": 6,
+   "seat": 1,
+   "game_map": "Cursed Hollow",
+   "tier": "low",
+   "legal": 84,
+   "visited": 3,
+   "q_spread": 0.13729414387774297,
+   "l_spread": 1.140232844990738,
+   "top_visits": [
+    183,
+    16,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gourdeau_disc.json",
+   "draft": 68,
+   "step": 7,
+   "seat": 0,
+   "game_map": "Volskaya Foundry",
+   "tier": "mid",
+   "legal": 83,
+   "visited": 2,
+   "q_spread": 0.250821578525913,
+   "l_spread": 0.13999553899536732,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_greedy__constrained_mcts.json",
+   "draft": 92,
+   "step": 6,
+   "seat": 1,
+   "game_map": "Infernal Shrines",
+   "tier": "low",
+   "legal": 84,
+   "visited": 4,
+   "q_spread": 0.28858027416672016,
+   "l_spread": 1.8776490064933844,
+   "top_visits": [
+    159,
+    28,
+    12,
+    1
+   ]
+  },
+  {
+   "file": "constrained_greedy__constrained_mcts.json",
+   "draft": 64,
+   "step": 6,
+   "seat": 1,
+   "game_map": "Infernal Shrines",
+   "tier": "mid",
+   "legal": 84,
+   "visited": 3,
+   "q_spread": 0.051708653002339844,
+   "l_spread": 2.925822127039873,
+   "top_visits": [
+    174,
+    25,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gourdeau.json",
+   "draft": 53,
+   "step": 7,
+   "seat": 0,
+   "game_map": "Towers of Doom",
+   "tier": "low",
+   "legal": 83,
+   "visited": 2,
+   "q_spread": 0.0006371211909089736,
+   "l_spread": 0.9448345497113744,
+   "top_visits": [
+    195,
+    5
+   ]
+  },
+  {
+   "file": "constrained_greedy__constrained_mcts.json",
+   "draft": 185,
+   "step": 6,
+   "seat": 1,
+   "game_map": "Braxis Holdout",
+   "tier": "mid",
+   "legal": 84,
+   "visited": 3,
+   "q_spread": 0.26530222179820884,
+   "l_spread": 1.548169851578673,
+   "top_visits": [
+    192,
+    7,
+    1
+   ]
+  },
+  {
+   "file": "mcts__constrained_mcts.json",
+   "draft": 183,
+   "step": 6,
+   "seat": 1,
+   "game_map": "Battlefield of Eternity",
+   "tier": "mid",
+   "legal": 84,
+   "visited": 2,
+   "q_spread": 0.1743013492518819,
+   "l_spread": 0.3063867203837978,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_greedy__constrained_mcts.json",
+   "draft": 136,
+   "step": 6,
+   "seat": 1,
+   "game_map": "Tomb of the Spider Queen",
+   "tier": "low",
+   "legal": 84,
+   "visited": 4,
+   "q_spread": 0.07669159434968087,
+   "l_spread": 1.7210612710609299,
+   "top_visits": [
+    100,
+    54,
+    45,
+    1
+   ]
+  },
+  {
+   "file": "gourdeau__constrained_mcts.json",
+   "draft": 81,
+   "step": 6,
+   "seat": 1,
+   "game_map": "Towers of Doom",
+   "tier": "high",
+   "legal": 84,
+   "visited": 2,
+   "q_spread": 0.262571841569329,
+   "l_spread": 1.3677892834221037,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "gourdeau_disc__constrained_mcts.json",
+   "draft": 191,
+   "step": 6,
+   "seat": 1,
+   "game_map": "Sky Temple",
+   "tier": "mid",
+   "legal": 84,
+   "visited": 3,
+   "q_spread": 0.1246732702051564,
+   "l_spread": 2.701506979600912,
+   "top_visits": [
+    188,
+    11,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gourdeau_disc.json",
+   "draft": 170,
+   "step": 7,
+   "seat": 0,
+   "game_map": "Blackheart's Bay",
+   "tier": "low",
+   "legal": 83,
+   "visited": 2,
+   "q_spread": 0.1246446578603505,
+   "l_spread": 0.3461977816802282,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gourdeau_disc.json",
+   "draft": 83,
+   "step": 7,
+   "seat": 0,
+   "game_map": "Warhead Junction",
+   "tier": "high",
+   "legal": 83,
+   "visited": 3,
+   "q_spread": 0.21171741691324264,
+   "l_spread": 3.3051383198259963,
+   "top_visits": [
+    192,
+    7,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gourdeau_disc.json",
+   "draft": 53,
+   "step": 7,
+   "seat": 0,
+   "game_map": "Towers of Doom",
+   "tier": "low",
+   "legal": 83,
+   "visited": 2,
+   "q_spread": 0.08871059184338348,
+   "l_spread": 0.4596256366381759,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__constrained_greedy.json",
+   "draft": 114,
+   "step": 7,
+   "seat": 0,
+   "game_map": "Blackheart's Bay",
+   "tier": "high",
+   "legal": 83,
+   "visited": 3,
+   "q_spread": 0.05499287988171997,
+   "l_spread": 1.1861255594337248,
+   "top_visits": [
+    133,
+    65,
+    2
+   ]
+  },
+  {
+   "file": "gd__constrained_mcts.json",
+   "draft": 111,
+   "step": 6,
+   "seat": 1,
+   "game_map": "Warhead Junction",
+   "tier": "mid",
+   "legal": 84,
+   "visited": 3,
+   "q_spread": 0.031681093990281406,
+   "l_spread": 2.2127709970594083,
+   "top_visits": [
+    168,
+    22,
+    10
+   ]
+  },
+  {
+   "file": "constrained_mcts__enriched.json",
+   "draft": 132,
+   "step": 7,
+   "seat": 0,
+   "game_map": "Garden of Terror",
+   "tier": "low",
+   "legal": 83,
+   "visited": 3,
+   "q_spread": 0.16553538591375616,
+   "l_spread": 2.9077778869679305,
+   "top_visits": [
+    125,
+    74,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__enriched.json",
+   "draft": 79,
+   "step": 7,
+   "seat": 0,
+   "game_map": "Sky Temple",
+   "tier": "high",
+   "legal": 83,
+   "visited": 4,
+   "q_spread": 0.1663098687440423,
+   "l_spread": 3.2660530609791354,
+   "top_visits": [
+    148,
+    45,
+    6,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gourdeau.json",
+   "draft": 198,
+   "step": 7,
+   "seat": 0,
+   "game_map": "Blackheart's Bay",
+   "tier": "high",
+   "legal": 83,
+   "visited": 2,
+   "q_spread": 0.11615688952451941,
+   "l_spread": 1.7461315798412436,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_greedy__constrained_mcts.json",
+   "draft": 163,
+   "step": 6,
+   "seat": 1,
+   "game_map": "Sky Temple",
+   "tier": "high",
+   "legal": 84,
+   "visited": 4,
+   "q_spread": 0.07777624045879705,
+   "l_spread": 2.986600314555374,
+   "top_visits": [
+    122,
+    69,
+    7,
+    2
+   ]
+  },
+  {
+   "file": "enriched__constrained_mcts.json",
+   "draft": 174,
+   "step": 6,
+   "seat": 1,
+   "game_map": "Garden of Terror",
+   "tier": "low",
+   "legal": 84,
+   "visited": 3,
+   "q_spread": 0.16327088028925374,
+   "l_spread": 1.9012050988769706,
+   "top_visits": [
+    114,
+    85,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__constrained_greedy.json",
+   "draft": 12,
+   "step": 7,
+   "seat": 0,
+   "game_map": "Volskaya Foundry",
+   "tier": "low",
+   "legal": 83,
+   "visited": 2,
+   "q_spread": 0.1509697144080247,
+   "l_spread": 0.434041614701556,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__k_oof.json",
+   "draft": 79,
+   "step": 7,
+   "seat": 0,
+   "game_map": "Sky Temple",
+   "tier": "high",
+   "legal": 83,
+   "visited": 2,
+   "q_spread": 0.11446966563858813,
+   "l_spread": 1.822933261448954,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gd.json",
+   "draft": 4,
+   "step": 8,
+   "seat": 0,
+   "game_map": "Cursed Hollow",
+   "tier": "low",
+   "legal": 82,
+   "visited": 3,
+   "q_spread": 0.25652621285692473,
+   "l_spread": 1.3922482368592064,
+   "top_visits": [
+    110,
+    89,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__mcts.json",
+   "draft": 48,
+   "step": 8,
+   "seat": 0,
+   "game_map": "Garden of Terror",
+   "tier": "low",
+   "legal": 82,
+   "visited": 4,
+   "q_spread": 0.04641134919053791,
+   "l_spread": 1.8873595727405426,
+   "top_visits": [
+    112,
+    67,
+    15,
+    6
+   ]
+  },
+  {
+   "file": "gourdeau_disc__constrained_mcts.json",
+   "draft": 30,
+   "step": 9,
+   "seat": 1,
+   "game_map": "Blackheart's Bay",
+   "tier": "high",
+   "legal": 81,
+   "visited": 2,
+   "q_spread": 0.2026685224876993,
+   "l_spread": 0.5876547015752092,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_greedy__constrained_mcts.json",
+   "draft": 190,
+   "step": 9,
+   "seat": 1,
+   "game_map": "Infernal Shrines",
+   "tier": "mid",
+   "legal": 81,
+   "visited": 2,
+   "q_spread": 0.05772895968721048,
+   "l_spread": 0.46450185954124557,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_greedy__constrained_mcts.json",
+   "draft": 178,
+   "step": 9,
+   "seat": 1,
+   "game_map": "Tomb of the Spider Queen",
+   "tier": "low",
+   "legal": 81,
+   "visited": 2,
+   "q_spread": 0.1706271764081424,
+   "l_spread": 2.532937209883194,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "gourdeau_disc__constrained_mcts.json",
+   "draft": 63,
+   "step": 9,
+   "seat": 1,
+   "game_map": "Hanamura Temple",
+   "tier": "mid",
+   "legal": 81,
+   "visited": 3,
+   "q_spread": 0.11235220990147032,
+   "l_spread": 2.63592324544344,
+   "top_visits": [
+    194,
+    5,
+    1
+   ]
+  },
+  {
+   "file": "gourdeau__constrained_mcts.json",
+   "draft": 168,
+   "step": 9,
+   "seat": 1,
+   "game_map": "Alterac Pass",
+   "tier": "low",
+   "legal": 81,
+   "visited": 5,
+   "q_spread": 0.10899589428615797,
+   "l_spread": 2.924201768668493,
+   "top_visits": [
+    139,
+    38,
+    15,
+    5,
+    3
+   ]
+  },
+  {
+   "file": "enriched__constrained_mcts.json",
+   "draft": 160,
+   "step": 9,
+   "seat": 1,
+   "game_map": "Garden of Terror",
+   "tier": "high",
+   "legal": 81,
+   "visited": 2,
+   "q_spread": 0.014586300468156788,
+   "l_spread": 2.6803137051859562,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "gourdeau_disc__constrained_mcts.json",
+   "draft": 127,
+   "step": 9,
+   "seat": 1,
+   "game_map": "Battlefield of Eternity",
+   "tier": "low",
+   "legal": 81,
+   "visited": 3,
+   "q_spread": 0.022800356379482967,
+   "l_spread": 0.6538997451617572,
+   "top_visits": [
+    114,
+    66,
+    20
+   ]
+  },
+  {
+   "file": "constrained_mcts__gourdeau.json",
+   "draft": 95,
+   "step": 8,
+   "seat": 0,
+   "game_map": "Towers of Doom",
+   "tier": "low",
+   "legal": 82,
+   "visited": 5,
+   "q_spread": 0.1378573047513476,
+   "l_spread": 3.2539056671611806,
+   "top_visits": [
+    144,
+    20,
+    18,
+    17,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gourdeau_disc.json",
+   "draft": 174,
+   "step": 8,
+   "seat": 0,
+   "game_map": "Garden of Terror",
+   "tier": "low",
+   "legal": 82,
+   "visited": 5,
+   "q_spread": 0.05394174424556908,
+   "l_spread": 1.9050609059543255,
+   "top_visits": [
+    150,
+    21,
+    14,
+    13,
+    2
+   ]
+  },
+  {
+   "file": "gourdeau__constrained_mcts.json",
+   "draft": 18,
+   "step": 9,
+   "seat": 1,
+   "game_map": "Cursed Hollow",
+   "tier": "mid",
+   "legal": 81,
+   "visited": 3,
+   "q_spread": 0.02239657020728114,
+   "l_spread": 4.224760941762742,
+   "top_visits": [
+    150,
+    49,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__k_oof.json",
+   "draft": 6,
+   "step": 8,
+   "seat": 0,
+   "game_map": "Garden of Terror",
+   "tier": "low",
+   "legal": 82,
+   "visited": 4,
+   "q_spread": 0.06592549479737281,
+   "l_spread": 2.5888162064024933,
+   "top_visits": [
+    156,
+    34,
+    6,
+    4
+   ]
+  },
+  {
+   "file": "gourdeau_disc__constrained_mcts.json",
+   "draft": 49,
+   "step": 9,
+   "seat": 1,
+   "game_map": "Hanamura Temple",
+   "tier": "low",
+   "legal": 81,
+   "visited": 2,
+   "q_spread": 0.04370853236965333,
+   "l_spread": 0.08664318795936854,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gourdeau_disc.json",
+   "draft": 23,
+   "step": 8,
+   "seat": 0,
+   "game_map": "Sky Temple",
+   "tier": "mid",
+   "legal": 82,
+   "visited": 2,
+   "q_spread": 0.20245905594223168,
+   "l_spread": 2.1026744014391205,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "k_oof__constrained_mcts.json",
+   "draft": 153,
+   "step": 9,
+   "seat": 1,
+   "game_map": "Warhead Junction",
+   "tier": "mid",
+   "legal": 81,
+   "visited": 4,
+   "q_spread": 0.21316721251877835,
+   "l_spread": 3.6795838428990377,
+   "top_visits": [
+    137,
+    45,
+    17,
+    1
+   ]
+  },
+  {
+   "file": "gourdeau_disc__constrained_mcts.json",
+   "draft": 30,
+   "step": 9,
+   "seat": 1,
+   "game_map": "Blackheart's Bay",
+   "tier": "high",
+   "legal": 81,
+   "visited": 3,
+   "q_spread": 0.06345517713239146,
+   "l_spread": 2.0538676333749244,
+   "top_visits": [
+    172,
+    25,
+    3
+   ]
+  },
+  {
+   "file": "enriched__constrained_mcts.json",
+   "draft": 141,
+   "step": 9,
+   "seat": 1,
+   "game_map": "Battlefield of Eternity",
+   "tier": "mid",
+   "legal": 81,
+   "visited": 2,
+   "q_spread": 0.1476407477727748,
+   "l_spread": 1.5160411680710695,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gourdeau.json",
+   "draft": 36,
+   "step": 8,
+   "seat": 0,
+   "game_map": "Infernal Shrines",
+   "tier": "high",
+   "legal": 82,
+   "visited": 3,
+   "q_spread": 0.15048595021676936,
+   "l_spread": 1.2353533402378938,
+   "top_visits": [
+    140,
+    59,
+    1
+   ]
+  },
+  {
+   "file": "gd__constrained_mcts.json",
+   "draft": 121,
+   "step": 9,
+   "seat": 1,
+   "game_map": "Sky Temple",
+   "tier": "high",
+   "legal": 81,
+   "visited": 2,
+   "q_spread": 0.023906835355588796,
+   "l_spread": 0.41298660396834475,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "mcts__constrained_mcts.json",
+   "draft": 90,
+   "step": 9,
+   "seat": 1,
+   "game_map": "Garden of Terror",
+   "tier": "low",
+   "legal": 81,
+   "visited": 2,
+   "q_spread": 0.12952009664451392,
+   "l_spread": 0.5159324126217761,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gourdeau_disc.json",
+   "draft": 54,
+   "step": 8,
+   "seat": 0,
+   "game_map": "Volskaya Foundry",
+   "tier": "low",
+   "legal": 82,
+   "visited": 3,
+   "q_spread": 0.1629093514097369,
+   "l_spread": 1.1808588350778604,
+   "top_visits": [
+    154,
+    45,
+    1
+   ]
+  },
+  {
+   "file": "constrained_greedy__constrained_mcts.json",
+   "draft": 144,
+   "step": 9,
+   "seat": 1,
+   "game_map": "Cursed Hollow",
+   "tier": "mid",
+   "legal": 81,
+   "visited": 3,
+   "q_spread": 0.11352983771387848,
+   "l_spread": 3.3516804417984556,
+   "top_visits": [
+    183,
+    11,
+    6
+   ]
+  },
+  {
+   "file": "constrained_mcts__enriched.json",
+   "draft": 155,
+   "step": 8,
+   "seat": 0,
+   "game_map": "Battlefield of Eternity",
+   "tier": "high",
+   "legal": 82,
+   "visited": 2,
+   "q_spread": 0.3228562886248763,
+   "l_spread": 0.33776538916116206,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__enriched.json",
+   "draft": 11,
+   "step": 8,
+   "seat": 0,
+   "game_map": "Towers of Doom",
+   "tier": "low",
+   "legal": 82,
+   "visited": 3,
+   "q_spread": 0.11340779644669785,
+   "l_spread": 0.2880715313073754,
+   "top_visits": [
+    102,
+    97,
+    1
+   ]
+  },
+  {
+   "file": "gourdeau_disc__constrained_mcts.json",
+   "draft": 146,
+   "step": 11,
+   "seat": 1,
+   "game_map": "Garden of Terror",
+   "tier": "mid",
+   "legal": 79,
+   "visited": 4,
+   "q_spread": 0.192228775157258,
+   "l_spread": 1.5799997395184735,
+   "top_visits": [
+    185,
+    7,
+    7,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__constrained_greedy.json",
+   "draft": 170,
+   "step": 10,
+   "seat": 0,
+   "game_map": "Blackheart's Bay",
+   "tier": "low",
+   "legal": 80,
+   "visited": 2,
+   "q_spread": 0.011737759204682452,
+   "l_spread": 1.920468602254795,
+   "top_visits": [
+    197,
+    3
+   ]
+  },
+  {
+   "file": "constrained_mcts__k_oof.json",
+   "draft": 93,
+   "step": 10,
+   "seat": 0,
+   "game_map": "Sky Temple",
+   "tier": "low",
+   "legal": 80,
+   "visited": 2,
+   "q_spread": 0.024604344415567136,
+   "l_spread": 0.7646336442923616,
+   "top_visits": [
+    121,
+    79
+   ]
+  },
+  {
+   "file": "constrained_mcts__enriched.json",
+   "draft": 153,
+   "step": 10,
+   "seat": 0,
+   "game_map": "Warhead Junction",
+   "tier": "mid",
+   "legal": 80,
+   "visited": 4,
+   "q_spread": 0.09924212991472481,
+   "l_spread": 1.1655074368874914,
+   "top_visits": [
+    171,
+    18,
+    8,
+    3
+   ]
+  },
+  {
+   "file": "gd__constrained_mcts.json",
+   "draft": 176,
+   "step": 11,
+   "seat": 1,
+   "game_map": "Infernal Shrines",
+   "tier": "low",
+   "legal": 79,
+   "visited": 4,
+   "q_spread": 0.04503451820256055,
+   "l_spread": 2.2731105294026217,
+   "top_visits": [
+    144,
+    43,
+    12,
+    1
+   ]
+  },
+  {
+   "file": "k_oof__constrained_mcts.json",
+   "draft": 33,
+   "step": 11,
+   "seat": 1,
+   "game_map": "Dragon Shire",
+   "tier": "high",
+   "legal": 79,
+   "visited": 4,
+   "q_spread": 0.12392650854180842,
+   "l_spread": 1.4877590768785276,
+   "top_visits": [
+    100,
+    90,
+    9,
+    1
+   ]
+  },
+  {
+   "file": "k_oof__constrained_mcts.json",
+   "draft": 128,
+   "step": 11,
+   "seat": 1,
+   "game_map": "Blackheart's Bay",
+   "tier": "low",
+   "legal": 79,
+   "visited": 2,
+   "q_spread": 0.12014774713746079,
+   "l_spread": 1.2849774472210123,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__constrained_greedy.json",
+   "draft": 78,
+   "step": 10,
+   "seat": 0,
+   "game_map": "Infernal Shrines",
+   "tier": "high",
+   "legal": 80,
+   "visited": 3,
+   "q_spread": 0.1496755575939686,
+   "l_spread": 3.405562634665258,
+   "top_visits": [
+    116,
+    83,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__mcts.json",
+   "draft": 2,
+   "step": 10,
+   "seat": 0,
+   "game_map": "Blackheart's Bay",
+   "tier": "low",
+   "legal": 80,
+   "visited": 3,
+   "q_spread": 0.034120928514455695,
+   "l_spread": 1.965498625077212,
+   "top_visits": [
+    166,
+    25,
+    9
+   ]
+  },
+  {
+   "file": "constrained_mcts__constrained_greedy.json",
+   "draft": 99,
+   "step": 10,
+   "seat": 0,
+   "game_map": "Battlefield of Eternity",
+   "tier": "mid",
+   "legal": 80,
+   "visited": 5,
+   "q_spread": 0.18223169101799458,
+   "l_spread": 3.9287014321917657,
+   "top_visits": [
+    87,
+    82,
+    20,
+    10,
+    1
+   ]
+  },
+  {
+   "file": "enriched__constrained_mcts.json",
+   "draft": 137,
+   "step": 11,
+   "seat": 1,
+   "game_map": "Towers of Doom",
+   "tier": "low",
+   "legal": 79,
+   "visited": 4,
+   "q_spread": 0.14390420555645478,
+   "l_spread": 1.3879989023993353,
+   "top_visits": [
+    164,
+    19,
+    16,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__k_oof.json",
+   "draft": 124,
+   "step": 10,
+   "seat": 0,
+   "game_map": "Volskaya Foundry",
+   "tier": "high",
+   "legal": 80,
+   "visited": 3,
+   "q_spread": 0.10771925109054908,
+   "l_spread": 1.8719818221955862,
+   "top_visits": [
+    183,
+    16,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__enriched.json",
+   "draft": 82,
+   "step": 10,
+   "seat": 0,
+   "game_map": "Volskaya Foundry",
+   "tier": "high",
+   "legal": 80,
+   "visited": 6,
+   "q_spread": 0.1581768532919784,
+   "l_spread": 3.23278934458925,
+   "top_visits": [
+    137,
+    25,
+    21,
+    13,
+    3
+   ]
+  },
+  {
+   "file": "k_oof__constrained_mcts.json",
+   "draft": 100,
+   "step": 11,
+   "seat": 1,
+   "game_map": "Blackheart's Bay",
+   "tier": "mid",
+   "legal": 79,
+   "visited": 4,
+   "q_spread": 0.1671129630707009,
+   "l_spread": 2.90832263751971,
+   "top_visits": [
+    116,
+    51,
+    32,
+    1
+   ]
+  },
+  {
+   "file": "constrained_greedy__constrained_mcts.json",
+   "draft": 111,
+   "step": 11,
+   "seat": 1,
+   "game_map": "Warhead Junction",
+   "tier": "mid",
+   "legal": 79,
+   "visited": 3,
+   "q_spread": 0.13826576543824876,
+   "l_spread": 1.5871307253588895,
+   "top_visits": [
+    150,
+    49,
+    1
+   ]
+  },
+  {
+   "file": "gourdeau__constrained_mcts.json",
+   "draft": 46,
+   "step": 11,
+   "seat": 1,
+   "game_map": "Cursed Hollow",
+   "tier": "low",
+   "legal": 79,
+   "visited": 5,
+   "q_spread": 0.2508144885144151,
+   "l_spread": 1.0173903116368468,
+   "top_visits": [
+    111,
+    43,
+    23,
+    22,
+    1
+   ]
+  },
+  {
+   "file": "gourdeau_disc__constrained_mcts.json",
+   "draft": 151,
+   "step": 11,
+   "seat": 1,
+   "game_map": "Towers of Doom",
+   "tier": "mid",
+   "legal": 79,
+   "visited": 3,
+   "q_spread": 0.1884903589128074,
+   "l_spread": 1.9892270876071807,
+   "top_visits": [
+    185,
+    14,
+    1
+   ]
+  },
+  {
+   "file": "enriched__constrained_mcts.json",
+   "draft": 194,
+   "step": 11,
+   "seat": 1,
+   "game_map": "Volskaya Foundry",
+   "tier": "mid",
+   "legal": 79,
+   "visited": 3,
+   "q_spread": 0.10041528849825332,
+   "l_spread": 1.7390454104908715,
+   "top_visits": [
+    123,
+    76,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__enriched.json",
+   "draft": 147,
+   "step": 10,
+   "seat": 0,
+   "game_map": "Hanamura Temple",
+   "tier": "mid",
+   "legal": 80,
+   "visited": 3,
+   "q_spread": 0.04014842403827934,
+   "l_spread": 3.973952252063449,
+   "top_visits": [
+    186,
+    8,
+    6
+   ]
+  },
+  {
+   "file": "k_oof__constrained_mcts.json",
+   "draft": 57,
+   "step": 11,
+   "seat": 1,
+   "game_map": "Battlefield of Eternity",
+   "tier": "mid",
+   "legal": 79,
+   "visited": 3,
+   "q_spread": 0.1947968657223823,
+   "l_spread": 1.4163286485098094,
+   "top_visits": [
+    185,
+    14,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__k_oof.json",
+   "draft": 133,
+   "step": 10,
+   "seat": 0,
+   "game_map": "Hanamura Temple",
+   "tier": "low",
+   "legal": 80,
+   "visited": 2,
+   "q_spread": 0.09144564448055575,
+   "l_spread": 3.704540785913399,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_greedy__constrained_mcts.json",
+   "draft": 184,
+   "step": 11,
+   "seat": 1,
+   "game_map": "Blackheart's Bay",
+   "tier": "mid",
+   "legal": 79,
+   "visited": 2,
+   "q_spread": 0.007210117993075249,
+   "l_spread": 1.3207678576279887,
+   "top_visits": [
+    196,
+    4
+   ]
+  },
+  {
+   "file": "constrained_mcts__constrained_greedy.json",
+   "draft": 101,
+   "step": 10,
+   "seat": 0,
+   "game_map": "Braxis Holdout",
+   "tier": "mid",
+   "legal": 80,
+   "visited": 2,
+   "q_spread": 0.09732949099408517,
+   "l_spread": 2.6241508320926603,
+   "top_visits": [
+    198,
+    2
+   ]
+  },
+  {
+   "file": "constrained_mcts__gourdeau_disc.json",
+   "draft": 74,
+   "step": 10,
+   "seat": 0,
+   "game_map": "Cursed Hollow",
+   "tier": "high",
+   "legal": 80,
+   "visited": 4,
+   "q_spread": 0.04294209282082906,
+   "l_spread": 2.2794839234105613,
+   "top_visits": [
+    112,
+    70,
+    10,
+    8
+   ]
+  },
+  {
+   "file": "mcts__constrained_mcts.json",
+   "draft": 168,
+   "step": 11,
+   "seat": 1,
+   "game_map": "Alterac Pass",
+   "tier": "low",
+   "legal": 79,
+   "visited": 3,
+   "q_spread": 0.04820141989400373,
+   "l_spread": 1.0762573711541399,
+   "top_visits": [
+    105,
+    59,
+    36
+   ]
+  },
+  {
+   "file": "constrained_mcts__constrained_greedy.json",
+   "draft": 13,
+   "step": 13,
+   "seat": 0,
+   "game_map": "Warhead Junction",
+   "tier": "low",
+   "legal": 77,
+   "visited": 4,
+   "q_spread": 0.10577869977874588,
+   "l_spread": 2.499573483248267,
+   "top_visits": [
+    167,
+    27,
+    5,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__mcts.json",
+   "draft": 164,
+   "step": 13,
+   "seat": 0,
+   "game_map": "Tomb of the Spider Queen",
+   "tier": "high",
+   "legal": 77,
+   "visited": 3,
+   "q_spread": 0.06289689371569585,
+   "l_spread": 2.6283722706513455,
+   "top_visits": [
+    101,
+    76,
+    23
+   ]
+  },
+  {
+   "file": "constrained_mcts__constrained_greedy.json",
+   "draft": 111,
+   "step": 13,
+   "seat": 0,
+   "game_map": "Warhead Junction",
+   "tier": "mid",
+   "legal": 77,
+   "visited": 2,
+   "q_spread": 0.11096244081774292,
+   "l_spread": 2.7400337147600933,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "k_oof__constrained_mcts.json",
+   "draft": 94,
+   "step": 12,
+   "seat": 1,
+   "game_map": "Tomb of the Spider Queen",
+   "tier": "low",
+   "legal": 78,
+   "visited": 4,
+   "q_spread": 0.05284811318729976,
+   "l_spread": 2.217395709906143,
+   "top_visits": [
+    81,
+    56,
+    55,
+    8
+   ]
+  },
+  {
+   "file": "constrained_mcts__constrained_greedy.json",
+   "draft": 11,
+   "step": 13,
+   "seat": 0,
+   "game_map": "Towers of Doom",
+   "tier": "low",
+   "legal": 43,
+   "visited": 3,
+   "q_spread": 0.1265584899575114,
+   "l_spread": 1.3078268418704644,
+   "top_visits": [
+    192,
+    7,
+    1
+   ]
+  },
+  {
+   "file": "k_oof__constrained_mcts.json",
+   "draft": 173,
+   "step": 12,
+   "seat": 1,
+   "game_map": "Dragon Shire",
+   "tier": "low",
+   "legal": 43,
+   "visited": 3,
+   "q_spread": 0.19281368169904778,
+   "l_spread": 1.9019440909637004,
+   "top_visits": [
+    153,
+    46,
+    1
+   ]
+  },
+  {
+   "file": "enriched__constrained_mcts.json",
+   "draft": 45,
+   "step": 12,
+   "seat": 1,
+   "game_map": "Braxis Holdout",
+   "tier": "low",
+   "legal": 78,
+   "visited": 5,
+   "q_spread": 0.12351299798832771,
+   "l_spread": 2.335605966088683,
+   "top_visits": [
+    137,
+    29,
+    17,
+    16,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__k_oof.json",
+   "draft": 86,
+   "step": 13,
+   "seat": 0,
+   "game_map": "Blackheart's Bay",
+   "tier": "low",
+   "legal": 43,
+   "visited": 2,
+   "q_spread": 0.09753287261476284,
+   "l_spread": 0.8957833937567559,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "gourdeau_disc__constrained_mcts.json",
+   "draft": 85,
+   "step": 12,
+   "seat": 1,
+   "game_map": "Battlefield of Eternity",
+   "tier": "low",
+   "legal": 78,
+   "visited": 5,
+   "q_spread": 0.10371764737192934,
+   "l_spread": 1.857017448062936,
+   "top_visits": [
+    119,
+    43,
+    23,
+    14,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gourdeau_disc.json",
+   "draft": 0,
+   "step": 13,
+   "seat": 0,
+   "game_map": "Alterac Pass",
+   "tier": "low",
+   "legal": 77,
+   "visited": 4,
+   "q_spread": 0.07722048856474806,
+   "l_spread": 2.417253600038277,
+   "top_visits": [
+    154,
+    24,
+    21,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gourdeau.json",
+   "draft": 128,
+   "step": 13,
+   "seat": 0,
+   "game_map": "Blackheart's Bay",
+   "tier": "low",
+   "legal": 77,
+   "visited": 3,
+   "q_spread": 0.16092405748458372,
+   "l_spread": 1.1783751902166912,
+   "top_visits": [
+    118,
+    81,
+    1
+   ]
+  },
+  {
+   "file": "mcts__constrained_mcts.json",
+   "draft": 179,
+   "step": 12,
+   "seat": 1,
+   "game_map": "Towers of Doom",
+   "tier": "low",
+   "legal": 41,
+   "visited": 2,
+   "q_spread": 0.2095975859078768,
+   "l_spread": 0.5385604736966245,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "gourdeau__constrained_mcts.json",
+   "draft": 37,
+   "step": 12,
+   "seat": 1,
+   "game_map": "Sky Temple",
+   "tier": "high",
+   "legal": 78,
+   "visited": 3,
+   "q_spread": 0.17594421255526305,
+   "l_spread": 2.6709374054285004,
+   "top_visits": [
+    194,
+    5,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__enriched.json",
+   "draft": 4,
+   "step": 13,
+   "seat": 0,
+   "game_map": "Cursed Hollow",
+   "tier": "low",
+   "legal": 42,
+   "visited": 3,
+   "q_spread": 0.0098794757471522,
+   "l_spread": 0.9338392626304213,
+   "top_visits": [
+    111,
+    88,
+    1
+   ]
+  },
+  {
+   "file": "gourdeau_disc__constrained_mcts.json",
+   "draft": 190,
+   "step": 12,
+   "seat": 1,
+   "game_map": "Infernal Shrines",
+   "tier": "mid",
+   "legal": 78,
+   "visited": 4,
+   "q_spread": 0.05528149661987847,
+   "l_spread": 1.8689945592676267,
+   "top_visits": [
+    119,
+    54,
+    23,
+    4
+   ]
+  },
+  {
+   "file": "constrained_mcts__mcts.json",
+   "draft": 175,
+   "step": 13,
+   "seat": 0,
+   "game_map": "Hanamura Temple",
+   "tier": "low",
+   "legal": 77,
+   "visited": 2,
+   "q_spread": 0.02356894986989272,
+   "l_spread": 0.6584365636592313,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "enriched__constrained_mcts.json",
+   "draft": 172,
+   "step": 12,
+   "seat": 1,
+   "game_map": "Cursed Hollow",
+   "tier": "low",
+   "legal": 42,
+   "visited": 3,
+   "q_spread": 0.0535022387370051,
+   "l_spread": 1.2406992674132882,
+   "top_visits": [
+    174,
+    25,
+    1
+   ]
+  },
+  {
+   "file": "gourdeau__constrained_mcts.json",
+   "draft": 154,
+   "step": 12,
+   "seat": 1,
+   "game_map": "Alterac Pass",
+   "tier": "high",
+   "legal": 78,
+   "visited": 5,
+   "q_spread": 0.06507033556175856,
+   "l_spread": 1.7086279469060521,
+   "top_visits": [
+    70,
+    47,
+    46,
+    35,
+    2
+   ]
+  },
+  {
+   "file": "k_oof__constrained_mcts.json",
+   "draft": 29,
+   "step": 12,
+   "seat": 1,
+   "game_map": "Battlefield of Eternity",
+   "tier": "high",
+   "legal": 78,
+   "visited": 3,
+   "q_spread": 0.015127956543989352,
+   "l_spread": 1.0078012550630033,
+   "top_visits": [
+    103,
+    91,
+    6
+   ]
+  },
+  {
+   "file": "mcts__constrained_mcts.json",
+   "draft": 92,
+   "step": 12,
+   "seat": 1,
+   "game_map": "Infernal Shrines",
+   "tier": "low",
+   "legal": 78,
+   "visited": 5,
+   "q_spread": 0.19867606570959118,
+   "l_spread": 2.70362397049309,
+   "top_visits": [
+    83,
+    44,
+    40,
+    32,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__mcts.json",
+   "draft": 2,
+   "step": 13,
+   "seat": 0,
+   "game_map": "Blackheart's Bay",
+   "tier": "low",
+   "legal": 77,
+   "visited": 2,
+   "q_spread": 0.033007551445642935,
+   "l_spread": 1.2044667830806874,
+   "top_visits": [
+    196,
+    4
+   ]
+  },
+  {
+   "file": "constrained_greedy__constrained_mcts.json",
+   "draft": 196,
+   "step": 12,
+   "seat": 1,
+   "game_map": "Alterac Pass",
+   "tier": "high",
+   "legal": 78,
+   "visited": 3,
+   "q_spread": 0.016974839226437388,
+   "l_spread": 0.2552651746108836,
+   "top_visits": [
+    128,
+    71,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gourdeau_disc.json",
+   "draft": 45,
+   "step": 13,
+   "seat": 0,
+   "game_map": "Braxis Holdout",
+   "tier": "low",
+   "legal": 77,
+   "visited": 3,
+   "q_spread": 0.20893834275303147,
+   "l_spread": 0.1958295575063138,
+   "top_visits": [
+    192,
+    7,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gourdeau.json",
+   "draft": 104,
+   "step": 13,
+   "seat": 0,
+   "game_map": "Garden of Terror",
+   "tier": "mid",
+   "legal": 77,
+   "visited": 3,
+   "q_spread": 0.017971115601269294,
+   "l_spread": 2.268018250094869,
+   "top_visits": [
+    159,
+    40,
+    1
+   ]
+  },
+  {
+   "file": "gourdeau__constrained_mcts.json",
+   "draft": 122,
+   "step": 12,
+   "seat": 1,
+   "game_map": "Tomb of the Spider Queen",
+   "tier": "high",
+   "legal": 78,
+   "visited": 5,
+   "q_spread": 0.0754156806725872,
+   "l_spread": 1.483215893053952,
+   "top_visits": [
+    82,
+    79,
+    22,
+    16,
+    1
+   ]
+  },
+  {
+   "file": "k_oof__constrained_mcts.json",
+   "draft": 164,
+   "step": 15,
+   "seat": 1,
+   "game_map": "Tomb of the Spider Queen",
+   "tier": "high",
+   "legal": 29,
+   "visited": 2,
+   "q_spread": 0.0708797138824101,
+   "l_spread": 0.15576557739564878,
+   "top_visits": [
+    174,
+    26
+   ]
+  },
+  {
+   "file": "gd__constrained_mcts.json",
+   "draft": 160,
+   "step": 15,
+   "seat": 1,
+   "game_map": "Garden of Terror",
+   "tier": "high",
+   "legal": 13,
+   "visited": 3,
+   "q_spread": 0.08088727705277038,
+   "l_spread": 0.7849466183246252,
+   "top_visits": [
+    124,
+    67,
+    9
+   ]
+  },
+  {
+   "file": "gourdeau_disc__constrained_mcts.json",
+   "draft": 149,
+   "step": 15,
+   "seat": 1,
+   "game_map": "Sky Temple",
+   "tier": "mid",
+   "legal": 31,
+   "visited": 2,
+   "q_spread": 0.0071649099359613055,
+   "l_spread": 0.6824409775350451,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "k_oof__constrained_mcts.json",
+   "draft": 96,
+   "step": 15,
+   "seat": 1,
+   "game_map": "Volskaya Foundry",
+   "tier": "low",
+   "legal": 13,
+   "visited": 2,
+   "q_spread": 0.036532602515995216,
+   "l_spread": 0.6961746998510758,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "enriched__constrained_mcts.json",
+   "draft": 130,
+   "step": 15,
+   "seat": 1,
+   "game_map": "Cursed Hollow",
+   "tier": "low",
+   "legal": 75,
+   "visited": 4,
+   "q_spread": 0.13558196989224236,
+   "l_spread": 1.3915584726045278,
+   "top_visits": [
+    143,
+    38,
+    18,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__mcts.json",
+   "draft": 30,
+   "step": 14,
+   "seat": 0,
+   "game_map": "Blackheart's Bay",
+   "tier": "high",
+   "legal": 76,
+   "visited": 5,
+   "q_spread": 0.12081381893680881,
+   "l_spread": 4.336395399089644,
+   "top_visits": [
+    169,
+    19,
+    7,
+    4,
+    1
+   ]
+  },
+  {
+   "file": "gourdeau__constrained_mcts.json",
+   "draft": 4,
+   "step": 15,
+   "seat": 1,
+   "game_map": "Cursed Hollow",
+   "tier": "low",
+   "legal": 13,
+   "visited": 2,
+   "q_spread": 0.09339387868469984,
+   "l_spread": 0.56893305930241,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "gourdeau__constrained_mcts.json",
+   "draft": 10,
+   "step": 15,
+   "seat": 1,
+   "game_map": "Tomb of the Spider Queen",
+   "tier": "low",
+   "legal": 75,
+   "visited": 4,
+   "q_spread": 0.05432315451543479,
+   "l_spread": 1.36743784885177,
+   "top_visits": [
+    182,
+    12,
+    5,
+    1
+   ]
+  },
+  {
+   "file": "gourdeau_disc__constrained_mcts.json",
+   "draft": 68,
+   "step": 15,
+   "seat": 1,
+   "game_map": "Volskaya Foundry",
+   "tier": "mid",
+   "legal": 28,
+   "visited": 2,
+   "q_spread": 0.13536641062360644,
+   "l_spread": 1.3869755127631151,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "k_oof__constrained_mcts.json",
+   "draft": 0,
+   "step": 15,
+   "seat": 1,
+   "game_map": "Alterac Pass",
+   "tier": "low",
+   "legal": 13,
+   "visited": 13,
+   "q_spread": 0.03763773028047135,
+   "l_spread": 1.689223343410467,
+   "top_visits": [
+    102,
+    41,
+    13,
+    6,
+    5
+   ]
+  },
+  {
+   "file": "gd__constrained_mcts.json",
+   "draft": 8,
+   "step": 15,
+   "seat": 1,
+   "game_map": "Infernal Shrines",
+   "tier": "low",
+   "legal": 27,
+   "visited": 2,
+   "q_spread": 0.11484283427468278,
+   "l_spread": 0.9925048561212129,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__k_oof.json",
+   "draft": 117,
+   "step": 14,
+   "seat": 0,
+   "game_map": "Dragon Shire",
+   "tier": "high",
+   "legal": 76,
+   "visited": 4,
+   "q_spread": 0.09058944876181135,
+   "l_spread": 1.1711531076921116,
+   "top_visits": [
+    155,
+    38,
+    6,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__mcts.json",
+   "draft": 64,
+   "step": 14,
+   "seat": 0,
+   "game_map": "Infernal Shrines",
+   "tier": "mid",
+   "legal": 76,
+   "visited": 4,
+   "q_spread": 0.051374172437759935,
+   "l_spread": 5.872743359885611,
+   "top_visits": [
+    96,
+    80,
+    23,
+    1
+   ]
+  },
+  {
+   "file": "constrained_greedy__constrained_mcts.json",
+   "draft": 176,
+   "step": 15,
+   "seat": 1,
+   "game_map": "Infernal Shrines",
+   "tier": "low",
+   "legal": 75,
+   "visited": 5,
+   "q_spread": 0.15819479374717904,
+   "l_spread": 2.6088529257549893,
+   "top_visits": [
+    149,
+    29,
+    12,
+    9,
+    1
+   ]
+  },
+  {
+   "file": "gourdeau__constrained_mcts.json",
+   "draft": 75,
+   "step": 15,
+   "seat": 1,
+   "game_map": "Dragon Shire",
+   "tier": "high",
+   "legal": 28,
+   "visited": 3,
+   "q_spread": 0.04276968443207041,
+   "l_spread": 0.37432900012295534,
+   "top_visits": [
+    115,
+    84,
+    1
+   ]
+  },
+  {
+   "file": "enriched__constrained_mcts.json",
+   "draft": 59,
+   "step": 15,
+   "seat": 1,
+   "game_map": "Braxis Holdout",
+   "tier": "mid",
+   "legal": 27,
+   "visited": 2,
+   "q_spread": 0.028469383958132033,
+   "l_spread": 0.23323505513713982,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gourdeau_disc.json",
+   "draft": 180,
+   "step": 14,
+   "seat": 0,
+   "game_map": "Volskaya Foundry",
+   "tier": "low",
+   "legal": 76,
+   "visited": 2,
+   "q_spread": 0.044366115611114365,
+   "l_spread": 0.3771780035991341,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_greedy__constrained_mcts.json",
+   "draft": 63,
+   "step": 15,
+   "seat": 1,
+   "game_map": "Hanamura Temple",
+   "tier": "mid",
+   "legal": 75,
+   "visited": 3,
+   "q_spread": 0.034500258032808706,
+   "l_spread": 2.3412678478589566,
+   "top_visits": [
+    192,
+    7,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gourdeau_disc.json",
+   "draft": 190,
+   "step": 14,
+   "seat": 0,
+   "game_map": "Infernal Shrines",
+   "tier": "mid",
+   "legal": 76,
+   "visited": 5,
+   "q_spread": 0.05955743210928155,
+   "l_spread": 2.864280834770834,
+   "top_visits": [
+    93,
+    57,
+    30,
+    12,
+    8
+   ]
+  },
+  {
+   "file": "constrained_greedy__constrained_mcts.json",
+   "draft": 157,
+   "step": 15,
+   "seat": 1,
+   "game_map": "Braxis Holdout",
+   "tier": "high",
+   "legal": 27,
+   "visited": 2,
+   "q_spread": 0.09084612619762245,
+   "l_spread": 0.7400277392761563,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__gourdeau.json",
+   "draft": 54,
+   "step": 14,
+   "seat": 0,
+   "game_map": "Volskaya Foundry",
+   "tier": "low",
+   "legal": 76,
+   "visited": 4,
+   "q_spread": 0.1510636928198048,
+   "l_spread": 1.8681778134863016,
+   "top_visits": [
+    94,
+    57,
+    48,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__k_oof.json",
+   "draft": 116,
+   "step": 14,
+   "seat": 0,
+   "game_map": "Cursed Hollow",
+   "tier": "high",
+   "legal": 29,
+   "visited": 3,
+   "q_spread": 0.056659852924374476,
+   "l_spread": 0.8746029294789079,
+   "top_visits": [
+    182,
+    17,
+    1
+   ]
+  },
+  {
+   "file": "constrained_mcts__k_oof.json",
+   "draft": 175,
+   "step": 14,
+   "seat": 0,
+   "game_map": "Hanamura Temple",
+   "tier": "low",
+   "legal": 76,
+   "visited": 2,
+   "q_spread": 0.08930384930237051,
+   "l_spread": 1.320031511280265,
+   "top_visits": [
+    198,
+    2
+   ]
+  },
+  {
+   "file": "k_oof__constrained_mcts.json",
+   "draft": 193,
+   "step": 15,
+   "seat": 1,
+   "game_map": "Towers of Doom",
+   "tier": "mid",
+   "legal": 13,
+   "visited": 2,
+   "q_spread": 0.07803165459192174,
+   "l_spread": 0.8211343395068638,
+   "top_visits": [
+    199,
+    1
+   ]
+  },
+  {
+   "file": "gourdeau__constrained_mcts.json",
+   "draft": 71,
+   "step": 15,
+   "seat": 1,
+   "game_map": "Battlefield of Eternity",
+   "tier": "high",
+   "legal": 75,
+   "visited": 4,
+   "q_spread": 0.17424539101367742,
+   "l_spread": 1.3867430401921004,
+   "top_visits": [
+    172,
+    22,
+    5,
+    1
+   ]
+  }
+ ]
+}
