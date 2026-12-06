@@ -365,7 +365,7 @@ def cmd_score():
         if "consensus/raw" not in row:
             print("incomplete", s)
             continue
-        new = [x for x in ALL_AGENTS + ["search_c"] if x != s]   # drafts added here do not move the paper's reference support
+        new = [x for x in ALL_AGENTS if x != s]   # the piKL drafts do not move the paper's reference support
         sel0, sel1 = (S0 == s) & ~np.isin(S1, new), (S1 == s) & ~np.isin(S0, new)
         mm = {k: np.concatenate([np.asarray(m0[k])[sel0], np.asarray(m1[k])[sel1]]) for k in ("min3", "pmi", "n5")}
         row["support"] = {"teams": int(len(mm["min3"])), "min3_below_25": float((mm["min3"] < 25).mean()),
