@@ -76,3 +76,7 @@ paper/hypothesis_system/runs/
 
 # Paper sources and drafts stay private (backed up to the NAS by sync/backup_papers.sh)
 /paper/
+
+# specialist check caches (player ids)
+training/paper1_revision/site/cache/specialist/
+training/paper1_revision/site/cache/overrating/
