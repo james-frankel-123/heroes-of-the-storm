@@ -506,6 +506,7 @@ class Search:
                     CN[pj][ACT[j]] += 1
                     CW[pj][ACT[j]] += v
         visits = CN[0].copy()
+        self.root_stats = (visits, CW[0].copy(), VIS[0], VAL[0])   # read by pikl_search.py
         if root_temp < 0.05:
             a = int(np.argmax(visits))
         else:
