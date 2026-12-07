@@ -53,23 +53,39 @@ OUT = os.path.join(core.RESULTS, "pikl")
 # PIKL_VARIANT=rootq: control arm added after the first results, the same closed-form move with the masked
 # MCTS policy kept as the root prior (anchor in the move choice only); lambda by the same rule on this
 # search's own root statistics, in its own file, fixed before its runs.
-ROOTQ = os.environ.get("PIKL_VARIANT") == "rootq"
+# Two further controls, added 2026-12-07 after an outside review asked whether the cost comes from the anchoring
+# idea or from the move rule (thinly visited children, and unvisited ones at the root's mean value, can win
+# the argmax). Both keep pi_GD as the root prior and the pair seeds of the main arm (common random numbers);
+# both rules were fixed before their runs:
+#   PIKL_VARIANT=bc0     lambda = 0, move = the most visited root child. Isolates the root-prior change.
+#   PIKL_VARIANT=minvis  the main arm's lambdas (lambda.json), argmax of Q + lambda log pi_GD over children
+#                        with at least NMIN = 10 visits (5% of the 200 simulations); if none qualifies, the
+#                        most visited child.
+VARIANT = os.environ.get("PIKL_VARIANT", "")
+assert VARIANT in ("", "rootq", "bc0", "minvis"), VARIANT
+ROOTQ = VARIANT == "rootq"
+PREFIX = {"": "pikl", "rootq": "piklq", "bc0": "piklb", "minvis": "piklv"}[VARIANT]
 LAMBDA_FILE = os.path.join(OUT, "lambda_rootq.json" if ROOTQ else "lambda.json")
 MULTS = (0.25, 1.0, 4.0)
-AGENTS = [f"{'piklq' if ROOTQ else 'pikl'}_m{m:g}" for m in MULTS]
-ALL_AGENTS = [f"{p}_m{m:g}" for p in ("pikl", "piklq") for m in MULTS]
+NMIN = 10
+AGENTS = ["piklb_m0"] if VARIANT == "bc0" else [f"{PREFIX}_m{m:g}" for m in MULTS]
+ALL_AGENTS = [f"{p}_m{m:g}" for p in ("pikl", "piklq") for m in MULTS] + ["piklb_m0"] + \
+             [f"piklv_m{m:g}" for m in MULTS]
 OPP8 = ["mcts", "constrained_mcts", "enriched", "constrained_greedy", "k_oof", "gourdeau", "gourdeau_disc", "gd"]
 PAIRS = [(a, o) for a in AGENTS for o in OPP8] + [(o, a) for a in AGENTS for o in OPP8]
 SIMS = 200
 TOPK = 5
 SEED_OFFSET = 30000
 CALIB_SEED = 20261206
-DIAG = {"decisions": 0, "differs_from_visit_argmax": 0, "chose_unvisited": 0, "pick_decisions": 0}
+DIAG = {"decisions": 0, "differs_from_visit_argmax": 0, "chose_unvisited": 0, "pick_decisions": 0,
+        "chose_under_nmin": 0}
 
 
 def lambdas():
+    if VARIANT == "bc0":
+        return {"piklb_m0": 0.0}
     L = json.load(open(LAMBDA_FILE))
-    return {f"{'piklq' if ROOTQ else 'pikl'}_m{float(m):g}": float(v) for m, v in L["lambda"].items()}
+    return {f"{PREFIX}_m{float(m):g}": float(v) for m, v in L["lambda"].items()}
 
 
 def anchor(x, our):
@@ -98,11 +114,18 @@ def make_cls():
             pa, m = self.anchor_
             q = np.where(N > 0, Wv / np.maximum(N, 1), val / vis)
             sc = np.where(m, q + self.lam * np.log(np.maximum(pa, 1e-300)), -np.inf)
-            a = int(np.argmax(sc))
+            if VARIANT == "bc0":
+                a = int(a_visit)
+            elif VARIANT == "minvis":
+                ok = m & (N >= NMIN)
+                a = int(np.argmax(np.where(ok, sc, -np.inf))) if ok.any() else int(a_visit)
+            else:
+                a = int(np.argmax(sc))
             self.root_q = (q, N, pa, m)
             DIAG["decisions"] += 1
             DIAG["differs_from_visit_argmax"] += int(a != a_visit)
             DIAG["chose_unvisited"] += int(N[a] == 0)
+            DIAG["chose_under_nmin"] += int(N[a] < NMIN)
             return a, visits
 
     return PiKLSearch
@@ -277,7 +300,8 @@ def cmd_pair(spec, n):
     t = time.time()
     R = se.run_pair(a, b, n)
     assert R["seed"] == seed
-    R["search"] = {k: {"pikl_lambda": lambdas()[k], "sims": SIMS, "root_prior": "mcts_policy" if ROOTQ else "pi_GD", "floor": False}
+    R["search"] = {k: {"pikl_lambda": lambdas()[k], "sims": SIMS, "root_prior": "mcts_policy" if ROOTQ else "pi_GD", "floor": False,
+                       "variant": VARIANT or "main", "nmin": NMIN if VARIANT == "minvis" else None}
                    for k in (a, b) if k in AGENTS}
     R["pikl_diag"] = dict(DIAG)
     R["secs"] = time.time() - t
@@ -345,7 +369,8 @@ def cmd_score():
     S0 = np.array([a for a, _, _ in recs])
     S1 = np.array([b for _, b, _ in recs])
     lam = {}
-    for f, pre in (("lambda.json", "pikl"), ("lambda_rootq.json", "piklq")):
+    lam["piklb_m0"] = 0.0
+    for f, pre in (("lambda.json", "pikl"), ("lambda_rootq.json", "piklq"), ("lambda.json", "piklv")):
         if os.path.exists(os.path.join(OUT, f)):
             L = json.load(open(os.path.join(OUT, f)))
             lam.update({f"{pre}_m{float(m):g}": float(v) for m, v in L["lambda"].items()})
@@ -373,7 +398,7 @@ def cmd_score():
                           "seen_exact": float((mm["n5"] > 0).mean())}
         if s in ALL_AGENTS:
             D = [json.load(open(pair_path(*p)))["pikl_diag"] for p in [(s, o) for o in OPP8] + [(o, s) for o in OPP8]]
-            row["diag"] = {k: int(sum(d[k] for d in D)) for k in D[0]}
+            row["diag"] = {k: int(sum(d.get(k, 0) for d in D)) for k in D[0]}
         res["strategies"][s] = row
     json.dump(res, open(os.path.join(OUT, "frontier.json"), "w"), indent=1)
     for s, r in res["strategies"].items():
