@@ -61,16 +61,19 @@ OUT = os.path.join(core.RESULTS, "pikl")
 #   PIKL_VARIANT=minvis  the main arm's lambdas (lambda.json), argmax of Q + lambda log pi_GD over children
 #                        with at least NMIN = 10 visits (5% of the 200 simulations); if none qualifies, the
 #                        most visited child.
+#   PIKL_VARIANT=q0      added 2026-12-07 after a second review noted bc0 changes both the penalty and the
+#                        final rule: lambda = 0 with the main arm's rule, i.e. argmax Q over legal children
+#                        (unvisited at the root's mean value). The matched zero-penalty control.
 VARIANT = os.environ.get("PIKL_VARIANT", "")
-assert VARIANT in ("", "rootq", "bc0", "minvis"), VARIANT
+assert VARIANT in ("", "rootq", "bc0", "minvis", "q0"), VARIANT
 ROOTQ = VARIANT == "rootq"
-PREFIX = {"": "pikl", "rootq": "piklq", "bc0": "piklb", "minvis": "piklv"}[VARIANT]
+PREFIX = {"": "pikl", "rootq": "piklq", "bc0": "piklb", "minvis": "piklv", "q0": "piklz"}[VARIANT]
 LAMBDA_FILE = os.path.join(OUT, "lambda_rootq.json" if ROOTQ else "lambda.json")
 MULTS = (0.25, 1.0, 4.0)
 NMIN = 10
-AGENTS = ["piklb_m0"] if VARIANT == "bc0" else [f"{PREFIX}_m{m:g}" for m in MULTS]
+AGENTS = ["piklb_m0"] if VARIANT == "bc0" else ["piklz_m0"] if VARIANT == "q0" else [f"{PREFIX}_m{m:g}" for m in MULTS]
 ALL_AGENTS = [f"{p}_m{m:g}" for p in ("pikl", "piklq") for m in MULTS] + ["piklb_m0"] + \
-             [f"piklv_m{m:g}" for m in MULTS]
+             [f"piklv_m{m:g}" for m in MULTS] + ["piklz_m0"]
 OPP8 = ["mcts", "constrained_mcts", "enriched", "constrained_greedy", "k_oof", "gourdeau", "gourdeau_disc", "gd"]
 PAIRS = [(a, o) for a in AGENTS for o in OPP8] + [(o, a) for a in AGENTS for o in OPP8]
 SIMS = 200
@@ -84,6 +87,8 @@ DIAG = {"decisions": 0, "differs_from_visit_argmax": 0, "chose_unvisited": 0, "p
 def lambdas():
     if VARIANT == "bc0":
         return {"piklb_m0": 0.0}
+    if VARIANT == "q0":
+        return {"piklz_m0": 0.0}
     L = json.load(open(LAMBDA_FILE))
     return {f"{PREFIX}_m{float(m):g}": float(v) for m, v in L["lambda"].items()}
 
@@ -370,6 +375,7 @@ def cmd_score():
     S1 = np.array([b for _, b, _ in recs])
     lam = {}
     lam["piklb_m0"] = 0.0
+    lam["piklz_m0"] = 0.0
     for f, pre in (("lambda.json", "pikl"), ("lambda_rootq.json", "piklq"), ("lambda.json", "piklv")):
         if os.path.exists(os.path.join(OUT, f)):
             L = json.load(open(os.path.join(OUT, f)))
